@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Una última pregunta ❤️</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+#noBtn{
+
+position:relative;
+
+transition:.25s;
+
+}
+
+#frase{
+
+margin-top:15px;
+
+color:#ff4f87;
+
+font-weight:bold;
+
+font-size:18px;
+
+height:30px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<div class="container fade">
+
+<img src="img/tatiana3.jpg" class="photo">
+
+<h2>❤️ Mi pregunta ❤️</h2>
+
+<p class="question">
+
+¿Me permites llamarte mi novia y caminar a tu lado cada día?
+
+</p>
+
+<p id="frase"></p>
+
+<div class="buttons">
+
+<button class="yes" onclick="acepto()">
+
+Sí ❤️
+
+</button>
+
+<button class="no" id="noBtn">
+
+No 💔
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+let intentos=0;
+
+const frases=[
+
+"🥺 ¿Segura?",
+
+"😝 Casi me atrapas",
+
+"❤️ Piénsalo otra vez",
+
+"😂 No tan rápido",
+
+"👀 Último intento..."
+
+];
+
+const no=document.getElementById("noBtn");
+
+const frase=document.getElementById("frase");
+
+no.addEventListener("mouseover",mover);
+
+no.addEventListener("click",mover);
+
+function mover(){
+
+if(intentos<5){
+
+frase.innerHTML=frases[intentos];
+
+const x=Math.random()*(window.innerWidth-150);
+
+const y=Math.random()*(window.innerHeight-80);
+
+no.style.position="fixed";
+
+no.style.left=x+"px";
+
+no.style.top=y+"px";
+
+intentos++;
+
+}else{
+
+alert("❤️ Gracias por todo.");
+
+}
+
+}
+
+function acepto(){
+
+alert("❤️ TE AMO ❤️");
+
+window.location="final.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

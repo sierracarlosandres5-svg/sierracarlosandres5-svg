@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para Ti ❤️</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<div class="container fade">
+
+<img src="img/tatiana2.jpg" class="photo">
+
+<h2>💌 Tengo algo que decirte...</h2>
+
+<p id="texto" class="typing"></p>
+
+<button class="yes" onclick="location.href='pregunta.html'">
+Continuar ❤️
+</button>
+
+</div>
+
+<script>
+
+const mensaje = "No quiero que seas una historia más en mi vida, quiero que seas esa persona con la que me quede cuando el tiempo pase y todo cambie. Por eso hoy te hago una pregunta simple que significa muchísimo para mí. ❤️";
+
+let i = 0;
+
+function escribir(){
+
+if(i < mensaje.length){
+
+document.getElementById("texto").innerHTML += mensaje.charAt(i);
+
+i++;
+
+setTimeout(escribir,45);
+
+}
+
+}
+
+escribir();
+
+</script>
+
+</body>
+
+</html>
